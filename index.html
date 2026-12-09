@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>John Paul N. Balanquit | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --border: #334155;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem 4rem;
+    }
+    .container { max-width: 860px; margin: 0 auto; }
+    header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 2rem;
+      margin-bottom: 1.5rem;
+    }
+    h1 { font-size: 1.85rem; letter-spacing: 0.02em; }
+    .role { color: var(--accent); font-weight: 600; margin: 0.25rem 0 0.85rem; }
+    .contact {
+      display: flex; flex-wrap: wrap; gap: 0.6rem 1.25rem;
+      font-size: 0.9rem; color: var(--muted);
+    }
+    .contact a { color: var(--accent); text-decoration: none; }
+    .contact a:hover { text-decoration: underline; }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem 2rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+      margin-bottom: 1rem;
+    }
+    .item { margin-bottom: 1.1rem; }
+    .item:last-child { margin-bottom: 0; }
+    .item-top {
+      display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.25rem;
+      font-weight: 600;
+    }
+    .item-sub { color: var(--accent); font-size: 0.9rem; margin-bottom: 0.25rem; }
+    .item-date { color: var(--muted); font-size: 0.85rem; }
+    p, li { color: #cbd5e1; font-size: 0.94rem; }
+
+    .skills { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .tag {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: var(--text);
+      padding: 0.35rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.86rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 1rem;
+    }
+    .doc-card {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0.9rem;
+    }
+    .doc-card h3 { font-size: 0.96rem; margin-bottom: 0.15rem; }
+    .doc-meta { font-size: 0.8rem; color: var(--muted); margin-bottom: 0.65rem; }
+    .doc-card img {
+      width: 100%;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      cursor: zoom-in;
+      display: block;
+    }
+    .doc-card img:hover { border-color: var(--accent); }
+
+    /* Lightbox for clicking images */
+    .lightbox {
+      position: fixed; inset: 0; background: rgba(0, 0, 0, 0.88);
+      display: none; align-items: center; justify-content: center;
+      padding: 1.5rem; z-index: 50; cursor: zoom-out;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox img { max-width: 94vw; max-height: 92vh; border-radius: 8px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>John Paul N. Balanquit</h1>
+      <div class="role">Bachelor of Industrial Technology (Civil Technology) &bull; TESDA NC II Certified</div>
+      <div class="contact">
+        <span>Baras, Rizal</span>
+        <span>0946 700 8358</span>
+        <a href="mailto:balanquitjohnpauln@gmail.com">balanquitjohnpauln@gmail.com</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>About Me</h2>
+      <p>Motivated and detail-oriented 4th-year Civil Technology student at Marikina Polytechnic College with hands-on experience in construction estimation, site inspection, safety compliance, and customer service encoding. Certified in TESDA Tile Setting NC II and Construction Painting NC II, eager to apply technical skills and strong work ethic in a dynamic team.</p>
+    </section>
+
+    <section>
+      <h2>Skills &amp; Certifications</h2>
+      <div class="skills">
+        <span class="tag">Tile Setting NC II</span>
+        <span class="tag">Construction Painting NC II</span>
+        <span class="tag">Construction Estimation &amp; Quotations</span>
+        <span class="tag">Laser Leveling &amp; Site Inspection</span>
+        <span class="tag">Basic First Aid &amp; Safety</span>
+        <span class="tag">Data Encoding &amp; Customer Assistance</span>
+        <span class="tag">Communication &amp; Time Management</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="item">
+        <div class="item-top">
+          <span>Quantity Surveyor / Safety Officer</span>
+          <span class="item-date">2026</span>
+        </div>
+        <div class="item-sub">Vinculum Construction Corp.</div>
+        <p>Handled supplier material orders, conducted site visits and laser-leveling measurements, prepared construction estimates and quotations, and demonstrated basic first aid and workplace safety procedures.</p>
+      </div>
+      <div class="item">
+        <div class="item-top">
+          <span>Assistant Encoder</span>
+          <span class="item-date">2020 – 2021</span>
+        </div>
+        <div class="item-sub">Bayad Center &mdash; Baliuag, Bulacan</div>
+        <p>Assisted customers with electric and water utility bill payments and processed remittance transactions accurately.</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="item">
+        <div class="item-top">
+          <span>Bachelor of Industrial Technology &mdash; Major in Civil Technology</span>
+          <span class="item-date">2023 – 2027</span>
+        </div>
+        <div class="item-sub">Marikina Polytechnic College</div>
+      </div>
+      <div class="item">
+        <div class="item-top">
+          <span>Senior High School &mdash; Technical-Vocational-Livelihood (Honor Student)</span>
+          <span class="item-date">2021 – 2023</span>
+        </div>
+        <div class="item-sub">Marikina Institute of Technology</div>
+      </div>
+      <div class="item">
+        <div class="item-top">
+          <span>Junior High School</span>
+          <span class="item-date">2017 – 2021</span>
+        </div>
+        <div class="item-sub">Baras Pinugay National High School</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Documents &amp; TESDA Certificates (Click to Enlarge)</h2>
+      <div class="grid">
+        <div class="doc-card">
+          <h3>Curriculum Vitae</h3>
+          <div class="doc-meta">Full Resume</div>
+          <img src="images/resume.jpg" alt="John Paul Balanquit Curriculum Vitae" />
+        </div>
+        <div class="doc-card">
+          <h3>TESDA National Certificate II</h3>
+          <div class="doc-meta">Tile Setting &bull; Issued Sep 04, 2026</div>
+          <img src="images/tile-setting-nc2.jpg" alt="TESDA Tile Setting NC II Certificate" />
+        </div>
+        <div class="doc-card">
+          <h3>TESDA National Certificate II</h3>
+          <div class="doc-meta">Construction Painting &bull; Issued Oct 23, 2026</div>
+          <img src="images/construction-painting-nc2.jpg" alt="TESDA Construction Painting NC II Certificate" />
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="lightbox" id="lightbox" onclick="this.classList.remove('open')">
+    <img id="lightbox-img" src="" alt="Enlarged Document" />
+  </div>
+
+  <script>
+    document.querySelectorAll('.doc-card img').forEach(img => {
+      img.addEventListener('click', () => {
+        document.getElementById('lightbox-img').src = img.src;
+        document.getElementById('lightbox').classList.add('open');
+      });
+    });
+  </script>
+</body>
+</html>
