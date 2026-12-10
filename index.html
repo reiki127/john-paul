@@ -18,10 +18,37 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: #0b1120 linear-gradient(rgba(11, 17, 32, 0.35), rgba(11, 17, 32, 0.45)), url("https://i.giphy.com/media/HN6GtkfRqeplS/giphy.gif") center/cover fixed;
+      background: var(--bg);
       color: var(--text);
       height: 100vh;
       overflow: hidden;
+    }
+
+    /* Fullscreen GIPHY Background */
+    .bg-embed {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .bg-embed iframe {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 177.78vh;
+      height: 100vh;
+      min-width: 100vw;
+      min-height: 56.25vw;
+      transform: translate(-50%, -50%);
+      border: 0;
+    }
+    .bg-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(11, 17, 32, 0.35);
+      z-index: 1;
+      pointer-events: none;
     }
 
     /* Desktop Icons */
@@ -118,6 +145,11 @@
   </style>
 </head>
 <body>
+
+  <div class="bg-embed">
+    <iframe src="https://giphy.com/embed/HN6GtkfRqeplS" allowFullScreen></iframe>
+  </div>
+  <div class="bg-overlay"></div>
 
   <div class="desktop-icons">
     <button type="button" class="icon-btn" data-win="about"><div class="icon-box">👷</div><span class="icon-label">About_Me.txt</span></button>
